@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run create-app:*)",
+      "Bash(npm run build:*)",
+      "Bash(npm run build:sample:*)",
+      "Bash(npm run build:test1:*)",
+      "Bash(npm run build:test-new:*)",
+      "Bash(mkdir:*)",
+      "Bash(ln:*)",
+      "Bash(npm run build:test-symlink:*)",
+      "Bash(cat:*)",
+      "Bash(tree:*)",
+      "Bash(chmod:*)",
+      "Bash(npm run clean:sample:*)",
+      "Bash(npm run clean:*)",
+      "Bash(npm run build:test-clean:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
