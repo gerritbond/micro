@@ -210,27 +210,14 @@ From the root directory:
 - `npm run test` - Run tests across all workspaces
 
 **Development (specific apps):**
-- `npm run dev:sample` - Start sample app dev server
-- `npm run dev:test1` - Start test1 app dev server
-- `npm run build:sample` - Build sample app
-- `npm run build:test1` - Build test1 app
-- `npm run clean:sample` - Clean sample app dist and node_modules
-- `npm run clean:test1` - Clean test1 app dist and node_modules
+- `npm install -w @micro/sample`
+- `npm run dev -w @micro/sample`
+- `npm run build -w @micro/sample`
+- `npm run clean -w @micro/sample`
 
 _Note: When you create a new app with `create-app`, convenience scripts are automatically added._
 
 ## Deployment
-
-Each microfrontend builds into a standalone bundle that can be deployed independently to any static hosting service.
-
-### Deployment Options
-
-**Static Hosting Providers:**
-- Netlify
-- Vercel
-- AWS S3 + CloudFront
-- Azure Static Web Apps
-- GitHub Pages
 
 ### Example: Deploy to CDN
 
@@ -259,20 +246,3 @@ console.log(entryAsset.file); // assets/index.[hash].js
 
 This allows you to build a container application that dynamically loads microfrontends at runtime.
 
-## Best Practices
-
-1. **Independent Deployability**: Each microfrontend should be independently deployable
-2. **Shared Dependencies**: Keep shared code in the `packages/` directory
-3. **Consistent Versions**: Use the same versions of Preact across all apps
-4. **Port Management**: Use different ports for each microfrontend (3001, 3002, etc.)
-5. **Type Safety**: Leverage TypeScript for better developer experience
-6. **Asset Manifest**: Use the generated manifest.json for dynamic loading in production
-7. **CDN Deployment**: Deploy each microfrontend to a CDN for optimal performance
-
-## Next Steps
-
-- Set up a container/host application to orchestrate microfrontends
-- Add shared component library in `packages/`
-- Configure module federation for runtime integration
-- Add testing setup (Vitest, Testing Library)
-- Set up CI/CD pipeline
