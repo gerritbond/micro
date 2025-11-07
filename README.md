@@ -49,17 +49,10 @@ Run all microfrontends in development mode:
 npm run dev
 ```
 
-Run a specific microfrontend using convenience scripts:
+Run a specific microfrontend:
 
 ```bash
-npm run dev:sample   # Start sample app on port 3001
-npm run dev:test1    # Start test1 app on port 3002
-```
-
-Or use the workspace flag directly:
-
-```bash
-npm run dev -w @micro/sample
+npm run dev -w @micro/sample   # Start sample app on port 3001
 ```
 
 ### Building
@@ -70,15 +63,7 @@ Build all microfrontends for production:
 npm run build
 ```
 
-Build a specific microfrontend using convenience scripts:
-
-```bash
-npm run build:sample   # Build sample app
-npm run build:test1    # Build test1 app
-```
-
-Or use the workspace flag directly:
-
+Build a specific microfrontend for production:
 ```bash
 npm run build -w @micro/sample
 ```
@@ -143,13 +128,12 @@ This will:
 - Update package name to `@micro/my-app`
 - Assign the next available port automatically
 - Update all references to use your app name
-- Add convenience scripts (`dev:my-app` and `build:my-app`) to root package.json
 
 Then install dependencies and start developing:
 
 ```bash
 npm install
-npm run dev:my-app
+npm run dev -w @micro/sample
 ```
 
 ### Manual Creation
